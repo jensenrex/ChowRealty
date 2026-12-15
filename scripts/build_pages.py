@@ -439,7 +439,7 @@ about_body = page_title_block(
     <section class="section" id="roadshows">
       <div class="container section-title">
         <h2>Roadshow track record</h2>
-        <p>Papua New Guinea is where Jensen ran profitable roadshows for Philippine developers. It is a short part of the story, not the whole of it. The work for retirees, balikbayans, and buyers in Spain continues.</p>
+        <p>Before focusing on retirees and balikbayans, Jensen built Chow Realty's name running profitable roadshows in Papua New Guinea for some of the Philippines' biggest developers.</p>
       </div>
       <div class="container">
         <div class="row gy-4">
@@ -500,7 +500,7 @@ about_body = page_title_block(
           <div class="col-lg-8 prose">
             <h2>Jensen Rex G. Chow</h2>
             <p>Jensen Rex G. Chow is the broker. He is a PRC-licensed real estate broker (PRC Real Estate Broker Reg. No. 0018663).</p>
-            <p>He grew up in Papua New Guinea, lived in the Philippines for 12 years, and now lives in Valencia, Spain. His degrees are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University. He attended Murray International Primary School in Port Moresby and St Ignatius' College in Sydney. The MBA was developed by Ateneo de Manila University with Regis University in Denver.</p>
+            <p>He grew up in Papua New Guinea, lived in the Philippines for 13 years, and now lives in Valencia, Spain. His degrees are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University. He attended Murray International Primary School in Port Moresby and St Ignatius' College in Sydney. The MBA was developed by Ateneo de Manila University with Regis University in Denver.</p>
             <p>Clients appreciate his casual yet professional style. He has taught capoeira at orphanages in Cebu City. Clients deal with him directly. There is one phone number and one email for the firm, so you are not passed between inboxes.</p>
             <h2>What he actually does</h2>
             <ul>
