@@ -87,10 +87,24 @@ SCHEMA = """<script type="application/ld+json" id="broker-schema">
       "@type": "AdministrativeArea",
       "name": "Metro Cebu, Philippines"
     },
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "PRC Real Estate Broker Registration",
+      "value": "0018663"
+    },
     "founder": {
       "@type": "Person",
-      "name": "Jensen Rex Chow",
-      "alternateName": "Jensen Sodicta",
+      "name": "Jensen Rex G. Chow",
+      "alternateName": ["Jensen Rex Chow", "Jensen Sodicta"],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Real Estate Broker",
+        "identifier": "0018663",
+        "recognizedBy": {
+          "@type": "GovernmentOrganization",
+          "name": "Professional Regulation Commission"
+        }
+      },
       "homeLocation": { "@type": "Place", "name": "Valencia, Spain" }
     },
     "currenciesAccepted": "PHP",
@@ -165,7 +179,8 @@ def chrome(title, description, canonical, active, body, extra_head="", og_image=
         <div class="col-lg-3 col-md-6">
           <h2 class="h4">Chow Realty</h2>
           <p>A PRC-licensed brokerage for condos and houses in Metro Cebu. Jensen Rex Chow is based in Valencia, Spain.</p>
-          <p data-prc-line><strong>PRC REB Licence No. [TO CONFIRM]</strong></p>
+          <p data-prc-line><strong>PRC Real Estate Broker Reg. No. 0018663</strong></p>
+          <p data-prc-valid hidden></p>
         </div>
         <div class="col-lg-3 col-md-6">
           <h2 class="h4">Contact</h2>
@@ -238,7 +253,8 @@ def page_title_block(h1, crumbs, intro=""):
         <div class="container">
           <div class="row justify-content-center text-center">
             <div class="col-lg-9">
-              <p class="licence-flag" data-prc-line>PRC REB Licence No. [TO CONFIRM]</p>
+              <p class="licence-flag" data-prc-line>PRC Real Estate Broker Reg. No. 0018663</p>
+              <p class="licence-flag" data-prc-valid hidden></p>
               <h1>{h1}</h1>
               {lead}
             </div>
@@ -266,7 +282,8 @@ index_body = f"""
       <div class="hero-shade"></div>
       <div class="container hero-content">
         <p class="hero-kicker">Metro Cebu</p>
-        <p class="licence-flag" data-prc-line>PRC REB Licence No. [TO CONFIRM]</p>
+        <p class="licence-flag" data-prc-line>PRC Real Estate Broker Reg. No. 0018663</p>
+        <p class="licence-flag" data-prc-valid hidden></p>
         <h1>Cebu condos and houses, explained plainly</h1>
         <p class="hero-lead">Chow Realty helps retirees, balikbayans, and buyers who live in Spain or elsewhere in Europe look at homes in Cebu. You can start with a video tour, and you can meet Jensen in Valencia.</p>
         <div class="hero-actions">
@@ -425,12 +442,12 @@ about_body = page_title_block(
           <div class="col-lg-4">
             <picture>
               <source type="image/webp" srcset="/assets/img/photos/jensen.webp">
-              <img class="portrait" src="/assets/img/photos/jensen.jpg" width="600" height="747" alt="Jensen Rex Chow, broker at Chow Realty" loading="lazy" decoding="async">
+              <img class="portrait" src="/assets/img/photos/jensen.jpg" width="600" height="747" alt="Jensen Rex G. Chow, real estate broker at Chow Realty" loading="lazy" decoding="async">
             </picture>
           </div>
           <div class="col-lg-8 prose">
-            <h2>Jensen Rex Chow</h2>
-            <p>Jensen Rex Chow, also known as Jensen Sodicta, is the broker. He is a PRC-licensed real estate broker. The licence number will be printed on this site as soon as it is confirmed. Until then it is shown as PRC REB Licence No. [TO CONFIRM].</p>
+            <h2>Jensen Rex G. Chow</h2>
+            <p>Jensen Rex G. Chow, also known as Jensen Sodicta, is the broker. He is a PRC-licensed real estate broker (PRC Real Estate Broker Reg. No. 0018663).</p>
             <p>He grew up in Papua New Guinea, lived in the Philippines for 13 years, and now lives in Valencia, Spain. His degrees, as published by him, are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University.</p>
             <p>Clients deal with him directly. There is one phone number and one email for the firm, so you are not passed between inboxes.</p>
             <h2>What he actually does</h2>
@@ -497,7 +514,8 @@ contact_body = page_title_block(
                 <p class="mb-0"><a href="https://www.google.com/maps/search/?api=1&amp;query=SkyRise+4B+Cebu+IT+Park" rel="noopener noreferrer">Map</a>. Arrange a visit. Jensen is based in Valencia, Spain.</p>
               </div>
             </div>
-            <p data-prc-line><strong>PRC REB Licence No. [TO CONFIRM]</strong></p>
+            <p data-prc-line><strong>PRC Real Estate Broker Reg. No. 0018663</strong></p>
+            <p data-prc-valid hidden></p>
           </div>
           <div class="col-lg-8">
             {FORM}

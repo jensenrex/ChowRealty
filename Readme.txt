@@ -12,7 +12,8 @@ Edit these before the site is finished:
    - contactEmail
    - web3formsAccessKey (https://web3forms.com). Leave blank to keep mailto / WhatsApp only.
    - ga4MeasurementId. Leave blank and Google Analytics stays off.
-   - prcLicenceNo. Leave [TO CONFIRM] until the PRC Real Estate Broker number is ready.
+   - prcLicenceNo is 0018663 (Jensen Rex G. Chow, Real Estate Broker).
+   - prcLicenceValidUntil. Leave blank until the validity date is known. The site hides that line while it is empty.
 2. Confirm the Cebu IT Park office address is still current.
 3. Confirm https://www.linkedin.com/company/chowrealty
 4. Add photographs for the Jagobiao house when you have them.

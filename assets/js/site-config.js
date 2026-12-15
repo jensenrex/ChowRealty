@@ -17,14 +17,20 @@
  *    and numbers.
  *
  * 4. prcLicenceNo
- *    Your PRC Real Estate Broker licence number. Leave "[TO CONFIRM]" until
- *    you have it. Ads for a broker have to show this number.
+ *    PRC Real Estate Broker registration number. Shown as
+ *    "PRC Real Estate Broker Reg. No." plus this value.
+ *
+ * 5. prcLicenceValidUntil
+ *    Validity / expiry date of that registration, as you want it printed
+ *    (for example "16 December 2028"). Leave "" until you have it.
+ *    The line stays hidden while this is empty.
  * ============================================================================= */
 window.CHOW_CONFIG = {
   contactEmail: "",
   web3formsAccessKey: "",
   ga4MeasurementId: "",
-  prcLicenceNo: "[TO CONFIRM]",
+  prcLicenceNo: "0018663",
+  prcLicenceValidUntil: "",
 
   phoneDisplay: "+63 917 167 1089",
   phoneTel: "+639171671089",
@@ -33,7 +39,7 @@ window.CHOW_CONFIG = {
 
   siteUrl: "https://www.chowrealty.com",
   linkedin: "https://www.linkedin.com/company/chowrealty",
-  agentName: "Jensen Rex Chow",
+  agentName: "Jensen Rex G. Chow",
   agentAlsoKnownAs: "Jensen Sodicta",
   agentBase: "Valencia, Spain"
 };
