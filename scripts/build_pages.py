@@ -74,6 +74,7 @@ SCHEMA = """<script type="application/ld+json" id="broker-schema">
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "name": "Chow Realty",
+    "description": "PRC-licensed brokerage in Metro Cebu. Jensen Rex G. Chow has run roadshows in Papua New Guinea for SMDC, Robinsons Land and Megaworld.",
     "url": "https://www.chowrealty.com/",
     "image": "https://www.chowrealty.com/assets/img/logo.png",
     "telephone": "+639171671089",
@@ -401,6 +402,7 @@ index_body = f"""
         <h2>Buying from somewhere else</h2>
         <p>Jensen Rex Chow lives in Valencia, Spain. If you are in Spain or elsewhere in Europe, you can sit down with him there. If you cannot fly yet, he can arrange a video tour with someone at the property.</p>
         <p>A video is a first look. It does not show the title, unpaid dues, or a tower that may still be built in front of the view. Before you send a reservation fee, ask where the money goes, whether it is refundable, and have a Philippine lawyer read the title papers.</p>
+        <p>He has run roadshows in Papua New Guinea for Philippine developers, and from 2027 he plans to go back three or four times a year. <a href="/about.html#roadshows">See the roadshow record</a>.</p>
         <p class="mb-0"><a href="/about.html">More about working with Chow Realty</a></p>
       </div>
     </section>
@@ -434,6 +436,58 @@ about_body = page_title_block(
     [("/", "Home"), ("", "About")],
     "A one-broker practice for people buying or renting in Metro Cebu from overseas.",
 ) + """
+    <section class="section" id="roadshows">
+      <div class="container section-title">
+        <h2>Roadshow track record</h2>
+        <p>Papua New Guinea is where Jensen ran profitable roadshows for Philippine developers. It is a short part of the story, not the whole of it. The work for retirees, balikbayans, and buyers in Spain continues.</p>
+      </div>
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="stat-card">
+              <p class="stat-num">8</p>
+              <p>Successful roadshows for SMDC and Robinsons Land in Papua New Guinea.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="stat-card">
+              <p class="stat-num">8th</p>
+              <p>Highest sales of Robinsons Land international marketing, at the 2014 RPMMC Awards Night, after 2 roadshows (6 weeks of selling).</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="stat-card">
+              <p class="stat-num">2019</p>
+              <p>Megaworld roadshow in Port Moresby.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="stat-card">
+              <p class="stat-num">580+</p>
+              <p>Papua New Guinean families helped to own condominiums, migrate, retire and educate their families in the Philippines.</p>
+            </article>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8 prose mt-4">
+            <p>Chow Realty develops sales and marketing strategies personalised to the developments and developers it works with. Jensen has done business in 14 cities around Papua New Guinea. The Chow family has called Papua New Guinea home for six generations, since the 1890s in Rabaul.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-background" id="png-2027">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h2>Back in Papua New Guinea from 2027</h2>
+            <p>From 2027, Jensen plans to return to Papua New Guinea three to four times a year to run roadshows again. Developers who want to reach buyers there, including overseas Filipino workers and their families, can contact him.</p>
+            <p class="mb-0"><a class="btn-enquiry d-inline-block" href="/contact.html">Talk to Jensen about a roadshow</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <div class="row gy-4">
@@ -446,8 +500,8 @@ about_body = page_title_block(
           <div class="col-lg-8 prose">
             <h2>Jensen Rex G. Chow</h2>
             <p>Jensen Rex G. Chow is the broker. He is a PRC-licensed real estate broker (PRC Real Estate Broker Reg. No. 0018663).</p>
-            <p>He grew up in Papua New Guinea, lived in the Philippines for 13 years, and now lives in Valencia, Spain. His degrees are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University.</p>
-            <p>Clients deal with him directly. There is one phone number and one email for the firm, so you are not passed between inboxes.</p>
+            <p>He grew up in Papua New Guinea, lived in the Philippines for 12 years, and now lives in Valencia, Spain. His degrees are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University. He attended Murray International Primary School in Port Moresby and St Ignatius' College in Sydney. The MBA was developed by Ateneo de Manila University with Regis University in Denver.</p>
+            <p>Clients appreciate his casual yet professional style. He has taught capoeira at orphanages in Cebu City. Clients deal with him directly. There is one phone number and one email for the firm, so you are not passed between inboxes.</p>
             <h2>What he actually does</h2>
             <ul>
               <li>Shows the current Cebu listings, in person or by video.</li>
@@ -473,7 +527,7 @@ about_body = page_title_block(
 
 write("about.html", chrome(
     "About Jensen Rex Chow | Chow Realty",
-    "Jensen Rex Chow is a PRC-licensed broker based in Valencia, Spain, working with buyers of Cebu condos and houses.",
+    "Jensen Rex G. Chow, a PRC-licensed broker. Roadshows in Papua New Guinea for SMDC, Robinsons Land and Megaworld, and help buying in Cebu from overseas.",
     "https://www.chowrealty.com/about.html",
     "about",
     about_body,
