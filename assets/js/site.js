@@ -50,7 +50,7 @@
   }
 
   function whatsappHref() {
-    var number = cfg.whatsappNumber || "639171671089";
+    var number = cfg.whatsappNumber || "61410880683";
     var message = cfg.whatsappMessage || "Hello Chow Realty, I have a question about Cebu property.";
     return "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
   }
@@ -79,8 +79,8 @@
     });
 
     document.querySelectorAll("[data-phone]").forEach(function (el) {
-      var display = cfg.phoneDisplay || "+63 917 167 1089";
-      var tel = cfg.phoneTel || "+639171671089";
+      var display = cfg.phoneDisplay || "+61 410 880 683";
+      var tel = cfg.phoneTel || "+61410880683";
       el.textContent = display;
       if (el.tagName === "A") el.setAttribute("href", "tel:" + tel);
     });

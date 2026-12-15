@@ -26,9 +26,9 @@ window.CHOW_CONFIG = {
   ga4MeasurementId: "",
   prcLicenceNo: "[TO CONFIRM]",
 
-  phoneDisplay: "+63 917 167 1089",
-  phoneTel: "+639171671089",
-  whatsappNumber: "639171671089",
+  phoneDisplay: "+61 410 880 683",
+  phoneTel: "+61410880683",
+  whatsappNumber: "61410880683",
   whatsappMessage: "Hello Chow Realty, I have a question about Cebu property.",
 
   siteUrl: "https://www.chowrealty.com",
