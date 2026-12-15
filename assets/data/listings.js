@@ -65,12 +65,13 @@ window.CHOW_LISTINGS = [
       rentMonthly: 90000
     },
     image: {
-      webp: "/assets/img/listings/heritage-placeholder-800.webp",
-      jpg: "/assets/img/listings/heritage-placeholder.jpg",
-      alt: "Placeholder: photographs of the Jagobiao house are not on the site yet",
+      webp: "/assets/img/listings/heritage/01-card.webp",
+      jpg: "/assets/img/listings/heritage/01_exterior_corner_facade_COVER.jpg",
+      alt: "Exterior corner facade of the 5-bedroom house at The Heritage, Jagobiao",
       width: 800,
-      height: 533
+      height: 395
     },
+    rentNote: "Minimum lease 1 year",
     interest: "buy-house"
   }
 ];

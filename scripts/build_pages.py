@@ -96,7 +96,6 @@ SCHEMA = """<script type="application/ld+json" id="broker-schema">
     "founder": {
       "@type": "Person",
       "name": "Jensen Rex G. Chow",
-      "alternateName": ["Jensen Rex Chow", "Jensen Sodicta"],
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Real Estate Broker",
@@ -194,7 +193,7 @@ def chrome(title, description, canonical, active, body, extra_head="", og_image=
         <div class="col-lg-3 col-md-6">
           <h2 class="h4">Cebu office</h2>
           <p>17th Floor, SkyRise 4B<br>West Geonzon Street<br>Cebu IT Park, Cebu City<br>Philippines</p>
-          <p>Please arrange a time before visiting. Jensen lives in Valencia and is not at the Cebu desk every day.</p>
+          <p>Please arrange a time before visiting.</p>
         </div>
         <div class="col-lg-3 col-md-6">
           <h2 class="h4">On this site</h2>
@@ -283,8 +282,6 @@ index_body = f"""
       <div class="hero-shade"></div>
       <div class="container hero-content">
         <p class="hero-kicker">Metro Cebu</p>
-        <p class="licence-flag" data-prc-line>PRC Real Estate Broker Reg. No. 0018663</p>
-        <p class="licence-flag" data-prc-valid hidden></p>
         <h1>Cebu condos and houses, explained plainly</h1>
         <p class="hero-lead">Chow Realty helps retirees, balikbayans, and buyers who live in Spain or elsewhere in Europe look at homes in Cebu. You can start with a video tour, and you can meet Jensen in Valencia.</p>
         <div class="hero-actions">
@@ -402,7 +399,7 @@ index_body = f"""
     <section class="section light-background" id="remote">
       <div class="container">
         <h2>Buying from somewhere else</h2>
-        <p>Jensen Rex Chow (also known as Jensen Sodicta) lives in Valencia, Spain. If you are in Spain or elsewhere in Europe, you can sit down with him there. If you cannot fly yet, he can arrange a video tour with someone at the property.</p>
+        <p>Jensen Rex Chow lives in Valencia, Spain. If you are in Spain or elsewhere in Europe, you can sit down with him there. If you cannot fly yet, he can arrange a video tour with someone at the property.</p>
         <p>A video is a first look. It does not show the title, unpaid dues, or a tower that may still be built in front of the view. Before you send a reservation fee, ask where the money goes, whether it is refundable, and have a Philippine lawyer read the title papers.</p>
         <p class="mb-0"><a href="/about.html">More about working with Chow Realty</a></p>
       </div>
@@ -448,8 +445,8 @@ about_body = page_title_block(
           </div>
           <div class="col-lg-8 prose">
             <h2>Jensen Rex G. Chow</h2>
-            <p>Jensen Rex G. Chow, also known as Jensen Sodicta, is the broker. He is a PRC-licensed real estate broker (PRC Real Estate Broker Reg. No. 0018663).</p>
-            <p>He grew up in Papua New Guinea, lived in the Philippines for 13 years, and now lives in Valencia, Spain. His degrees, as published by him, are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University.</p>
+            <p>Jensen Rex G. Chow is the broker. He is a PRC-licensed real estate broker (PRC Real Estate Broker Reg. No. 0018663).</p>
+            <p>He grew up in Papua New Guinea, lived in the Philippines for 13 years, and now lives in Valencia, Spain. His degrees are a Bachelor of Laws and a Bachelor of Business from the University of Technology Sydney, and an Ateneo-Regis MBA from Ateneo de Manila University.</p>
             <p>Clients deal with him directly. There is one phone number and one email for the firm, so you are not passed between inboxes.</p>
             <h2>What he actually does</h2>
             <ul>
@@ -458,7 +455,7 @@ about_body = page_title_block(
               <li>Points retirees to the Philippine Retirement Authority for the SRRV. He does not issue visas.</li>
               <li>Coordinates with the seller on papers. A lawyer should still read the title.</li>
             </ul>
-            <p>Ask how Chow Realty is paid before you engage us. Brokerage commissions are agreed in writing. Do not assume a listing price already includes every tax.</p>
+            <p>Brokerage commissions are agreed in writing. Do not assume a listing price already includes every tax.</p>
             <h2>A remote purchase, step by step</h2>
             <ol>
               <li>You send an enquiry or a WhatsApp message. A short call follows, on Philippine time or European time.</li>
@@ -466,7 +463,7 @@ about_body = page_title_block(
               <li>If you want to go further, a Philippine lawyer checks the title, the tax declaration, and, for a condo, whether foreign ownership is still inside the 40% cap.</li>
               <li>You pay only against a written schedule, to an account you can tie to the seller or developer. A reservation fee should say whether it is refundable.</li>
             </ol>
-            <p>Jensen can meet buyers in Valencia, and elsewhere in Spain by arrangement. The Cebu office address is 17th Floor, SkyRise 4B, West Geonzon Street, Cebu IT Park. Arrange a time before you go. He is not there every day.</p>
+            <p>Jensen can meet buyers in Valencia, and elsewhere in Spain by arrangement. The Cebu office address is 17th Floor, SkyRise 4B, West Geonzon Street, Cebu IT Park.</p>
             <p><a class="btn-enquiry d-inline-block" href="/contact.html">Contact Chow Realty</a></p>
           </div>
         </div>
@@ -740,10 +737,9 @@ heritage = page_title_block(
         <div class="row gy-4">
           <div class="col-lg-7 order-2 order-lg-1">
             <picture>
-              <source type="image/webp" srcset="/assets/img/listings/heritage-placeholder-800.webp 800w, /assets/img/listings/heritage-placeholder.webp 1200w" sizes="(min-width: 992px) 58vw, 100vw">
-              <img src="/assets/img/listings/heritage-placeholder.jpg" width="1200" height="800" alt="Placeholder: photographs of the Jagobiao house are not on the site yet" fetchpriority="high" decoding="async">
+              <source type="image/webp" srcset="/assets/img/listings/heritage/01_exterior_corner_facade_COVER-1200.webp">
+              <img src="/assets/img/listings/heritage/01_exterior_corner_facade_COVER.jpg" width="1600" height="790" alt="Exterior corner facade of the 5-bedroom house at The Heritage, Jagobiao" fetchpriority="high">
             </picture>
-            <p class="mt-2 mb-0">Photographs are not on this site yet. Ask for a video tour and we will send what we have.</p>
           </div>
           <div class="col-lg-5 order-1 order-lg-2" data-listing-id="the-heritage-jagobiao">
             <div class="page-price-box" data-price-slot>
@@ -753,13 +749,116 @@ heritage = page_title_block(
                 <p class="offer"><span class="offer-label">For rent</span> <strong>PHP 90,000 per month</strong></p>
               </div>
             </div>
-            <p>The house is offered for sale at PHP 24,000,000, or for rent at PHP 90,000 a month. The two prices are alternatives. Rent is not added to the sale price.</p>
+            <p>The house is offered for sale at PHP 24,000,000, or for rent at PHP 90,000 a month. The minimum lease is one year. The two prices are alternatives. Rent is not added to the sale price.</p>
             <p>
               <a class="btn-enquiry d-inline-block me-2 mb-2" href="/contact.html?interest=buy-house&amp;listing=The%20Heritage%2C%20Jagobiao">Ask about buying</a>
               <a class="btn-enquiry d-inline-block mb-2" href="/contact.html?interest=rent&amp;listing=The%20Heritage%2C%20Jagobiao">Ask about renting</a>
             </p>
           </div>
         </div>
+
+        <h2 class="h3 mt-5">Photographs</h2>
+        <p>Thirty photographs of the house, the garden, and the subdivision gate. Select a photo to see it larger.</p>
+        <div class="photo-grid" data-photo-grid>
+            <button type="button" data-full="/assets/img/listings/heritage/01_exterior_corner_facade_COVER.jpg" data-alt="Exterior corner facade of the 5-bedroom house at The Heritage, Jagobiao" aria-label="Exterior corner facade of the 5-bedroom house at The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/01_exterior_corner_facade_COVER.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/02_exterior_front_gate_peacock.jpg" data-alt="Front gate of the house, with a peacock at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Front gate of the house, with a peacock at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/02_exterior_front_gate_peacock.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/03_view_subdivision_entrance_guardhouse.jpg" data-alt="View toward the subdivision entrance and guardhouse at the 5-bedroom house, The Heritage, Jagobiao" aria-label="View toward the subdivision entrance and guardhouse at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/03_view_subdivision_entrance_guardhouse.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/04_living_room.jpg" data-alt="Living room at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Living room at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/04_living_room.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/05_dining_kitchen.jpg" data-alt="Dining area and kitchen at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Dining area and kitchen at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/05_dining_kitchen.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/06_sitting_room_office.jpg" data-alt="Sitting room used as an office at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Sitting room used as an office at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/06_sitting_room_office.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/07_bedroom_with_kitchenette.jpg" data-alt="Bedroom with a kitchenette at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Bedroom with a kitchenette at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/07_bedroom_with_kitchenette.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/08_bedroom_2.jpg" data-alt="Second bedroom at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Second bedroom at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/08_bedroom_2.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/09_bedroom_3_with_ensuite.jpg" data-alt="Third bedroom, with an ensuite at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Third bedroom, with an ensuite at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/09_bedroom_3_with_ensuite.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/10_bedroom_4.jpg" data-alt="Fourth bedroom at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Fourth bedroom at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/10_bedroom_4.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/11_bathroom_jacuzzi_tub.jpg" data-alt="Bathroom with a jacuzzi tub at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Bathroom with a jacuzzi tub at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/11_bathroom_jacuzzi_tub.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/12_bathroom_2.jpg" data-alt="Second bathroom at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Second bathroom at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/12_bathroom_2.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/13_bathroom_3.jpg" data-alt="Third bathroom at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Third bathroom at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/13_bathroom_3.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/14_hallway.jpg" data-alt="Hallway at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Hallway at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/14_hallway.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/15_hallway_2.jpg" data-alt="Hallway, second view at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Hallway, second view at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/15_hallway_2.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/16_hallway_3.jpg" data-alt="Hallway, third view at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Hallway, third view at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/16_hallway_3.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/17_covered_balcony_stairs.jpg" data-alt="Covered balcony and stairs at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Covered balcony and stairs at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/17_covered_balcony_stairs.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/18_covered_terrace_plants.jpg" data-alt="Covered terrace with plants at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Covered terrace with plants at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/18_covered_terrace_plants.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/19_covered_carport.jpg" data-alt="Covered carport at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Covered carport at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/19_covered_carport.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/20_covered_service_area.jpg" data-alt="Covered service area at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Covered service area at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/20_covered_service_area.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/21_garden_from_above.jpg" data-alt="Garden seen from above at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Garden seen from above at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/21_garden_from_above.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/22_garden_lawn.jpg" data-alt="Garden lawn at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Garden lawn at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/22_garden_lawn.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/23_garden_flowers.jpg" data-alt="Garden flowers at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Garden flowers at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/23_garden_flowers.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/24_garden_side_lawn.jpg" data-alt="Lawn along the side of the house at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Lawn along the side of the house at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/24_garden_side_lawn.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/25_garden_side_path.jpg" data-alt="Path along the side of the garden at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Path along the side of the garden at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/25_garden_side_path.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/26_garden_path_pots.jpg" data-alt="Garden path with pots at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Garden path with pots at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/26_garden_path_pots.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/27_garden_path_2.jpg" data-alt="Garden path, second view at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Garden path, second view at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/27_garden_path_2.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/28_garden_tree.jpg" data-alt="Tree in the garden at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Tree in the garden at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/28_garden_tree.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/29_subdivision_heritage_gate_2023.jpg" data-alt="The Heritage subdivision gate at the 5-bedroom house, The Heritage, Jagobiao" aria-label="The Heritage subdivision gate at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/29_subdivision_heritage_gate_2023.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+            <button type="button" data-full="/assets/img/listings/heritage/30_street_view_from_balcony.jpg" data-alt="Street view from a balcony at the 5-bedroom house, The Heritage, Jagobiao" aria-label="Street view from a balcony at the 5-bedroom house, The Heritage, Jagobiao">
+              <img src="/assets/img/listings/heritage/thumbs/30_street_view_from_balcony.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            </button>
+        </div>
+        <dialog class="photo-lightbox" data-photo-lightbox aria-label="Photograph">
+          <button type="button" class="photo-close" data-photo-close aria-label="Close">×</button>
+          <button type="button" class="photo-nav photo-prev" data-photo-prev aria-label="Previous photo">‹</button>
+          <button type="button" class="photo-nav photo-next" data-photo-next aria-label="Next photo">›</button>
+          <img alt="">
+          <p class="photo-caption"></p>
+        </dialog>
+
         <div class="row mt-4">
           <div class="col-lg-8 prose">
             <h2>The house</h2>
@@ -767,11 +866,11 @@ heritage = page_title_block(
             <table class="facts">
               <tbody>
                 <tr><th scope="row">Asking sale price</th><td>PHP 24,000,000</td></tr>
-                <tr><th scope="row">Asking rent</th><td>PHP 90,000 per month</td></tr>
+                <tr><th scope="row">Asking rent</th><td>PHP 90,000 per month. Minimum lease 1 year.</td></tr>
                 <tr><th scope="row">Lot area</th><td>401 sqm</td></tr>
                 <tr><th scope="row">Floor area</th><td>320.79 sqm</td></tr>
                 <tr><th scope="row">Bedrooms</th><td>5</td></tr>
-                <tr><th scope="row">Photographs</th><td>Not yet available</td></tr>
+                <tr><th scope="row">Photographs</th><td>30 photographs on this page</td></tr>
               </tbody>
             </table>
             <h2>Who can buy the land</h2>
@@ -779,7 +878,7 @@ heritage = page_title_block(
             <p>Read the <a href="/guides/buying-a-cebu-condo-as-a-foreigner.html">note on foreign ownership</a> before you treat the sale price as something you can complete in your own name. Renting does not transfer the land, and is often the simpler path for a foreign national who wants to live in the house.</p>
             <aside class="check-note">
               <h2>Check before you rely on this</h2>
-              <p>There is no public listing page to cross-check yet, and there are no photographs here. Ask for a video tour, the title, the tax declaration, and the latest real property tax receipt. Association or village dues, if any, are not known to us yet.</p>
+              <p>There is no public listing page to cross-check yet. Ask to see the title, the tax declaration, and the latest real property tax receipt. Association or village dues, if any, are not known to us yet.</p>
             </aside>
           </div>
         </div>
