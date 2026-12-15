@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /listings/TEMPLATE.html
+
+Sitemap: https://www.chowrealty.com/sitemap.xml

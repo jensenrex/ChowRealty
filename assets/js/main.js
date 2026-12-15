@@ -33,7 +33,17 @@
     mobileNavToggleBtn.classList.toggle('bi-x');
   }
   if (mobileNavToggleBtn) {
-    mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
+    mobileNavToggleBtn.setAttribute('aria-expanded', 'false');
+    mobileNavToggleBtn.addEventListener('click', () => {
+      mobileNavToogle();
+      mobileNavToggleBtn.setAttribute('aria-expanded', document.body.classList.contains('mobile-nav-active') ? 'true' : 'false');
+    });
+    mobileNavToggleBtn.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        mobileNavToggleBtn.click();
+      }
+    });
   }
 
   /**
@@ -95,6 +105,7 @@
    * Animation on scroll function and init
    */
   function aosInit() {
+    if (!window.AOS) return;
     AOS.init({
       duration: 600,
       easing: 'ease-in-out',
@@ -121,6 +132,7 @@
    * Init swiper sliders
    */
   function initSwiper() {
+    if (!window.Swiper) return;
     document.querySelectorAll(".init-swiper").forEach(function(swiperElement) {
       let config = JSON.parse(
         swiperElement.querySelector(".swiper-config").innerHTML.trim()
@@ -139,6 +151,8 @@
   /**
    * Initiate Pure Counter
    */
-  new PureCounter();
+  if (window.PureCounter) {
+    new PureCounter();
+  }
 
 })();
