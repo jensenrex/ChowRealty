@@ -238,6 +238,7 @@
             };
             if (validUntil) credential.expires = validUntil;
             data.founder.name = "Jensen Rex G. Chow";
+            delete data.founder.alternateName;
             data.founder.hasCredential = credential;
           }
         }
@@ -262,6 +263,42 @@
       window.gtag("js", new Date());
       window.gtag("config", ga);
     }
+
+    document.querySelectorAll("[data-photo-grid]").forEach(function (grid) {
+      var dialog = document.querySelector("[data-photo-lightbox]");
+      if (!dialog || !dialog.showModal) return;
+      var img = dialog.querySelector("img");
+      var caption = dialog.querySelector(".photo-caption");
+      var buttons = Array.prototype.slice.call(grid.querySelectorAll("[data-full]"));
+      var index = 0;
+
+      function show(next) {
+        if (!buttons.length) return;
+        index = (next + buttons.length) % buttons.length;
+        var button = buttons[index];
+        img.src = button.getAttribute("data-full");
+        img.alt = button.getAttribute("data-alt") || "";
+        if (caption) caption.textContent = (index + 1) + " of " + buttons.length + ". " + img.alt;
+        if (!dialog.open) dialog.showModal();
+      }
+
+      buttons.forEach(function (button, buttonIndex) {
+        button.addEventListener("click", function () { show(buttonIndex); });
+      });
+      dialog.querySelector("[data-photo-prev]").addEventListener("click", function () { show(index - 1); });
+      dialog.querySelector("[data-photo-next]").addEventListener("click", function () { show(index + 1); });
+      dialog.querySelector("[data-photo-close]").addEventListener("click", function () { dialog.close(); });
+      dialog.addEventListener("click", function (event) {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowRight") { event.preventDefault(); show(index + 1); }
+        if (event.key === "ArrowLeft") { event.preventDefault(); show(index - 1); }
+      });
+      dialog.addEventListener("close", function () {
+        img.removeAttribute("src");
+      });
+    });
   }
 
   if (document.readyState === "loading") {

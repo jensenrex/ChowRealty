@@ -41,6 +41,5 @@ window.CHOW_CONFIG = {
   siteUrl: "https://www.chowrealty.com",
   linkedin: "https://www.linkedin.com/company/chowrealty",
   agentName: "Jensen Rex G. Chow",
-  agentAlsoKnownAs: "Jensen Sodicta",
   agentBase: "Valencia, Spain"
 };
