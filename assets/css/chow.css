@@ -107,6 +107,10 @@
   margin-bottom: 0.35rem;
 }
 
+[data-prc-valid][hidden] {
+  display: none !important;
+}
+
 .licence-flag {
   display: inline-block;
   background: #fff;

@@ -57,7 +57,12 @@
 
   function init() {
     var email = emailReady(cfg.contactEmail);
-    var licence = (cfg.prcLicenceNo || "[TO CONFIRM]").trim() || "[TO CONFIRM]";
+    var licenceNo = (cfg.prcLicenceNo || "").trim();
+    var licenceKnown = licenceNo && !/confirm/i.test(licenceNo);
+    var licenceLine = licenceKnown
+      ? "PRC Real Estate Broker Reg. No. " + licenceNo
+      : "PRC Real Estate Broker Reg. No. [TO CONFIRM]";
+    var validUntil = (cfg.prcLicenceValidUntil || "").trim();
     var accessKey = keyReady(cfg.web3formsAccessKey);
 
     document.querySelectorAll("[data-contact-email]").forEach(function (el) {
@@ -71,7 +76,21 @@
     });
 
     document.querySelectorAll("[data-prc-line]").forEach(function (el) {
-      el.textContent = "PRC REB Licence No. " + licence;
+      if (el.querySelector("strong")) {
+        el.innerHTML = "<strong>" + esc(licenceLine) + "</strong>";
+      } else {
+        el.textContent = licenceLine;
+      }
+    });
+
+    document.querySelectorAll("[data-prc-valid]").forEach(function (el) {
+      if (!validUntil) {
+        el.hidden = true;
+        el.textContent = "";
+        return;
+      }
+      el.hidden = false;
+      el.textContent = "Valid until " + validUntil;
     });
 
     document.querySelectorAll("[data-whatsapp]").forEach(function (el) {
@@ -201,12 +220,26 @@
       try {
         var data = JSON.parse(schemaEl.textContent);
         if (email) data.email = email;
-        if (licence && !/confirm/i.test(licence)) {
+        if (licenceKnown) {
           data.identifier = {
             "@type": "PropertyValue",
-            "name": "PRC Real Estate Broker Licence",
-            "value": licence
+            "name": "PRC Real Estate Broker Registration",
+            "value": licenceNo
           };
+          if (data.founder && typeof data.founder === "object") {
+            var credential = {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Real Estate Broker",
+              "identifier": licenceNo,
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Professional Regulation Commission"
+              }
+            };
+            if (validUntil) credential.expires = validUntil;
+            data.founder.name = "Jensen Rex G. Chow";
+            data.founder.hasCredential = credential;
+          }
         }
         schemaEl.textContent = JSON.stringify(data);
       } catch (err) {
