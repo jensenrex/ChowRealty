@@ -3,8 +3,9 @@
  * This is the only file you need to edit for the items below.
  *
  * 1. contactEmail
- *    The inbox that should receive enquiries. Leave "" until you have one.
- *    The site then shows "[TO CONFIRM]" and points people to WhatsApp.
+ *    Inbox for enquiries. Set to jensen@chowrealty.com.
+ *    Leave "" only if that address must come down; the site then shows
+ *    "[TO CONFIRM]" and points people to WhatsApp.
  *
  * 2. web3formsAccessKey
  *    Free key from https://web3forms.com — create a form, paste the access key.
@@ -26,7 +27,7 @@
  *    The line stays hidden while this is empty.
  * ============================================================================= */
 window.CHOW_CONFIG = {
-  contactEmail: "",
+  contactEmail: "jensen@chowrealty.com",
   web3formsAccessKey: "",
   ga4MeasurementId: "",
   prcLicenceNo: "0018663",

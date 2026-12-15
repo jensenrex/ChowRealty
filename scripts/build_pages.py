@@ -60,7 +60,7 @@ FORM = r"""
               <button class="btn-enquiry" type="submit">Send enquiry</button>
               <p class="form-status mt-3" hidden></p>
               <textarea class="mailto-copy mt-2" hidden readonly aria-label="Enquiry text to copy"></textarea>
-              <p class="mt-3 mb-1">Or <a data-whatsapp href="https://wa.me/639171671089">WhatsApp +63 917 167 1089</a>, or email <a data-contact-email href="/contact.html">[TO CONFIRM]</a>.</p>
+              <p class="mt-3 mb-1">Or <a data-whatsapp href="https://wa.me/639171671089">WhatsApp +63 917 167 1089</a>, or email <a data-contact-email href="mailto:jensen@chowrealty.com">jensen@chowrealty.com</a>.</p>
               <p class="mb-0" data-privacy>We use what you send only to reply to your enquiry.</p>
             </div>
             <noscript>
@@ -77,6 +77,7 @@ SCHEMA = """<script type="application/ld+json" id="broker-schema">
     "url": "https://www.chowrealty.com/",
     "image": "https://www.chowrealty.com/assets/img/logo.png",
     "telephone": "+639171671089",
+    "email": "jensen@chowrealty.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "17th Floor, SkyRise 4B, West Geonzon Street, Cebu IT Park",
@@ -187,7 +188,7 @@ def chrome(title, description, canonical, active, body, extra_head="", og_image=
           <p>
             <strong>Phone:</strong> <a data-phone href="tel:+639171671089">+63 917 167 1089</a><br>
             <strong>WhatsApp:</strong> <a data-whatsapp href="https://wa.me/639171671089">+63 917 167 1089</a><br>
-            <strong>Email:</strong> <a data-contact-email href="/contact.html">[TO CONFIRM]</a>
+            <strong>Email:</strong> <a data-contact-email href="mailto:jensen@chowrealty.com">jensen@chowrealty.com</a>
           </p>
         </div>
         <div class="col-lg-3 col-md-6">
@@ -485,7 +486,7 @@ write("about.html", chrome(
 contact_body = page_title_block(
     "Contact",
     [("/", "Home"), ("", "Contact")],
-    "WhatsApp is the fastest way to reach Jensen. The form below sends once email is connected.",
+    "WhatsApp is the fastest way to reach Jensen. You can also email jensen@chowrealty.com or use the form.",
 ) + f"""
     <section class="contact section">
       <div class="container">
@@ -503,7 +504,7 @@ contact_body = page_title_block(
               <i class="bi bi-envelope flex-shrink-0"></i>
               <div>
                 <h2 class="h3">Email</h2>
-                <p class="mb-0"><a data-contact-email href="/contact.html">[TO CONFIRM]</a></p>
+                <p class="mb-0"><a data-contact-email href="mailto:jensen@chowrealty.com">jensen@chowrealty.com</a></p>
               </div>
             </div>
             <div class="info-item d-flex mb-4">

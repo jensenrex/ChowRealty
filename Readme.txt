@@ -9,7 +9,7 @@ The BootstrapMade credit in the footer must stay.
 Edit these before the site is finished:
 
 1. assets/js/site-config.js
-   - contactEmail
+   - contactEmail is jensen@chowrealty.com.
    - web3formsAccessKey (https://web3forms.com). Leave blank to keep mailto / WhatsApp only.
    - ga4MeasurementId. Leave blank and Google Analytics stays off.
    - prcLicenceNo is 0018663 (Jensen Rex G. Chow, Real Estate Broker).
