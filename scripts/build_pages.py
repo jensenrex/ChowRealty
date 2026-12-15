@@ -60,11 +60,11 @@ FORM = r"""
               <button class="btn-enquiry" type="submit">Send enquiry</button>
               <p class="form-status mt-3" hidden></p>
               <textarea class="mailto-copy mt-2" hidden readonly aria-label="Enquiry text to copy"></textarea>
-              <p class="mt-3 mb-1">Or <a data-whatsapp href="https://wa.me/61410880683">WhatsApp +61 410 880 683</a>, or email <a data-contact-email href="/contact.html">[TO CONFIRM]</a>.</p>
+              <p class="mt-3 mb-1">Or <a data-whatsapp href="https://wa.me/639171671089">WhatsApp +63 917 167 1089</a>, or email <a data-contact-email href="/contact.html">[TO CONFIRM]</a>.</p>
               <p class="mb-0" data-privacy>We use what you send only to reply to your enquiry.</p>
             </div>
             <noscript>
-              <p>This form needs JavaScript to send. Message us on WhatsApp at +61 410 880 683 instead.</p>
+              <p>This form needs JavaScript to send. Message us on WhatsApp at +63 917 167 1089 instead.</p>
             </noscript>
           </form>
 """
@@ -76,7 +76,7 @@ SCHEMA = """<script type="application/ld+json" id="broker-schema">
     "name": "Chow Realty",
     "url": "https://www.chowrealty.com/",
     "image": "https://www.chowrealty.com/assets/img/logo.png",
-    "telephone": "+61410880683",
+    "telephone": "+639171671089",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "17th Floor, SkyRise 4B, West Geonzon Street, Cebu IT Park",
@@ -170,8 +170,8 @@ def chrome(title, description, canonical, active, body, extra_head="", og_image=
         <div class="col-lg-3 col-md-6">
           <h2 class="h4">Contact</h2>
           <p>
-            <strong>Phone:</strong> <a data-phone href="tel:+61410880683">+61 410 880 683</a><br>
-            <strong>WhatsApp:</strong> <a data-whatsapp href="https://wa.me/61410880683">+61 410 880 683</a><br>
+            <strong>Phone:</strong> <a data-phone href="tel:+639171671089">+63 917 167 1089</a><br>
+            <strong>WhatsApp:</strong> <a data-whatsapp href="https://wa.me/639171671089">+63 917 167 1089</a><br>
             <strong>Email:</strong> <a data-contact-email href="/contact.html">[TO CONFIRM]</a>
           </p>
         </div>
@@ -207,7 +207,7 @@ def chrome(title, description, canonical, active, body, extra_head="", og_image=
     </div>
   </footer>
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-  <a class="whatsapp-float" data-whatsapp href="https://wa.me/61410880683" aria-label="Chat with Chow Realty on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+  <a class="whatsapp-float" data-whatsapp href="https://wa.me/639171671089" aria-label="Chat with Chow Realty on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
   <script src="/assets/js/site-config.js"></script>
   <script src="/assets/data/listings.js"></script>
   <script src="/assets/js/main.js"></script>
@@ -478,8 +478,8 @@ contact_body = page_title_block(
               <i class="bi bi-telephone flex-shrink-0"></i>
               <div>
                 <h2 class="h3">Phone and WhatsApp</h2>
-                <p class="mb-1"><a data-phone href="tel:+61410880683">+61 410 880 683</a></p>
-                <p class="mb-0"><a data-whatsapp href="https://wa.me/61410880683">Open WhatsApp</a></p>
+                <p class="mb-1"><a data-phone href="tel:+639171671089">+63 917 167 1089</a></p>
+                <p class="mb-0"><a data-whatsapp href="https://wa.me/639171671089">Open WhatsApp</a></p>
               </div>
             </div>
             <div class="info-item d-flex mb-4">
@@ -509,7 +509,7 @@ contact_body = page_title_block(
 
 write("contact.html", chrome(
     "Contact Chow Realty",
-    "WhatsApp +61 410 880 683, or send an enquiry about a Cebu condo or house. Jensen Rex Chow is based in Valencia, Spain.",
+    "WhatsApp +63 917 167 1089, or send an enquiry about a Cebu condo or house. Jensen Rex Chow is based in Valencia, Spain.",
     "https://www.chowrealty.com/contact.html",
     "contact",
     contact_body,
@@ -551,7 +551,7 @@ thanks_body = page_title_block(
 ) + """
     <section class="section">
       <div class="container">
-        <p>If you do not hear back within a few days, send a WhatsApp message to <a data-whatsapp href="https://wa.me/61410880683">+61 410 880 683</a>. The form only delivers after an access key is added in the site config.</p>
+        <p>If you do not hear back within a few days, send a WhatsApp message to <a data-whatsapp href="https://wa.me/639171671089">+63 917 167 1089</a>. The form only delivers after an access key is added in the site config.</p>
         <p><a href="/listings.html">Back to listings</a></p>
       </div>
     </section>
