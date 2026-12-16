@@ -723,8 +723,8 @@ edades = page_title_block(
         <div class="row gy-4">
           <div class="col-lg-7 order-2 order-lg-1">
             <picture>
-              <source type="image/webp" srcset="/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe-1200.webp">
-              <img src="/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg" width="1600" height="1200" alt="Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug" fetchpriority="high">
+              <source type="image/webp" srcset="/assets/img/listings/edades/08_loft_bed_from_above-1200.webp">
+              <img src="/assets/img/listings/edades/08_loft_bed_from_above.jpg" width="1600" height="1200" alt="Loft bed seen from above at Residencia Edades, Lahug" fetchpriority="high">
             </picture>
           </div>
           <div class="col-lg-5 order-1 order-lg-2" data-listing-id="residencia-edades-lahug">
@@ -740,8 +740,8 @@ edades = page_title_block(
         <h2 class="h3 mt-5">Photographs</h2>
         <p>Select a photo to see it larger. <a href="https://www.lamudi.com.ph/property/0198744b-6e48-755c-bd35-9a6e25720008" rel="noopener noreferrer">The Lamudi listing</a> has further photographs.</p>
         <div class="photo-grid" data-photo-grid>
-            <button type="button" data-full="/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg" data-alt="Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug" aria-label="Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug">
-              <img src="/assets/img/listings/edades/thumbs/01_bedroom_loft_storage_wardrobe.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            <button type="button" data-full="/assets/img/listings/edades/08_loft_bed_from_above.jpg" data-alt="Loft bed seen from above at Residencia Edades, Lahug" aria-label="Loft bed seen from above at Residencia Edades, Lahug">
+              <img src="/assets/img/listings/edades/thumbs/08_loft_bed_from_above.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
             </button>
             <button type="button" data-full="/assets/img/listings/edades/02_loft_bed_desk_shelves.jpg" data-alt="Loft bed, desk, and shelves at Residencia Edades, Lahug" aria-label="Loft bed, desk, and shelves at Residencia Edades, Lahug">
               <img src="/assets/img/listings/edades/thumbs/02_loft_bed_desk_shelves.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
@@ -761,8 +761,8 @@ edades = page_title_block(
             <button type="button" data-full="/assets/img/listings/edades/07_bedroom_open_wardrobe_storage.jpg" data-alt="Bedroom with an open wardrobe and storage at Residencia Edades, Lahug" aria-label="Bedroom with an open wardrobe and storage at Residencia Edades, Lahug">
               <img src="/assets/img/listings/edades/thumbs/07_bedroom_open_wardrobe_storage.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
             </button>
-            <button type="button" data-full="/assets/img/listings/edades/08_loft_bed_from_above.jpg" data-alt="Loft bed seen from above at Residencia Edades, Lahug" aria-label="Loft bed seen from above at Residencia Edades, Lahug">
-              <img src="/assets/img/listings/edades/thumbs/08_loft_bed_from_above.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
+            <button type="button" data-full="/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg" data-alt="Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug" aria-label="Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug">
+              <img src="/assets/img/listings/edades/thumbs/01_bedroom_loft_storage_wardrobe.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
             </button>
             <button type="button" data-full="/assets/img/listings/edades/09_bedroom_under_loft_shelving.jpg" data-alt="Bedroom under the loft, with shelving, at Residencia Edades, Lahug" aria-label="Bedroom under the loft, with shelving, at Residencia Edades, Lahug">
               <img src="/assets/img/listings/edades/thumbs/09_bedroom_under_loft_shelving.webp" alt="" width="640" height="480" loading="lazy" decoding="async">
@@ -828,11 +828,11 @@ write("listings/residencia-edades-lahug.html", chrome(
     "https://www.chowrealty.com/listings/residencia-edades-lahug.html",
     "listings",
     edades,
-    og_image="https://www.chowrealty.com/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg",
+    og_image="https://www.chowrealty.com/assets/img/listings/edades/08_loft_bed_from_above.jpg",
     extra_head="""<script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"RealEstateListing","name":"1-bedroom condo, Residencia Edades, Lahug","url":"https://www.chowrealty.com/listings/residencia-edades-lahug.html","image":"https://www.chowrealty.com/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg","description":"22 sqm furnished condominium on the 6th floor of Residencia Edades, Lahug, Cebu City. For sale.","address":{"@type":"PostalAddress","streetAddress":"1st Street, Lahug","addressLocality":"Cebu City","addressRegion":"Cebu","addressCountry":"PH"},"floorSize":{"@type":"QuantitativeValue","value":22,"unitCode":"MTK"},"numberOfRooms":1,"offers":{"@type":"Offer","price":"2099999","priceCurrency":"PHP","availability":"https://schema.org/InStock","businessFunction":"http://purl.org/goodrelations/v1#Sell"}}
+    {"@context":"https://schema.org","@type":"RealEstateListing","name":"1-bedroom condo, Residencia Edades, Lahug","url":"https://www.chowrealty.com/listings/residencia-edades-lahug.html","image":"https://www.chowrealty.com/assets/img/listings/edades/08_loft_bed_from_above.jpg","description":"22 sqm furnished condominium on the 6th floor of Residencia Edades, Lahug, Cebu City. For sale.","address":{"@type":"PostalAddress","streetAddress":"1st Street, Lahug","addressLocality":"Cebu City","addressRegion":"Cebu","addressCountry":"PH"},"floorSize":{"@type":"QuantitativeValue","value":22,"unitCode":"MTK"},"numberOfRooms":1,"offers":{"@type":"Offer","price":"2099999","priceCurrency":"PHP","availability":"https://schema.org/InStock","businessFunction":"http://purl.org/goodrelations/v1#Sell"}}
     </script>
-    <link rel="preload" as="image" href="/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe-1200.webp" type="image/webp">""",
+    <link rel="preload" as="image" href="/assets/img/listings/edades/08_loft_bed_from_above-1200.webp" type="image/webp">""",
 ))
 
 heritage = page_title_block(
