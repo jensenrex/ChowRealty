@@ -46,11 +46,11 @@ window.CHOW_LISTINGS = [
       rentMonthly: null
     },
     image: {
-      webp: "/assets/img/listings/residencia-edades-800.webp",
-      jpg: "/assets/img/listings/residencia-edades-1200.jpg",
-      alt: "Loft bed in the furnished 1-bedroom condo at Residencia Edades, Lahug",
+      webp: "/assets/img/listings/edades/01-card.webp",
+      jpg: "/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg",
+      alt: "Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug",
       width: 800,
-      height: 578
+      height: 600
     },
     interest: "buy-condo"
   },
