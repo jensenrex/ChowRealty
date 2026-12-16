@@ -46,9 +46,9 @@ window.CHOW_LISTINGS = [
       rentMonthly: null
     },
     image: {
-      webp: "/assets/img/listings/edades/01-card.webp",
-      jpg: "/assets/img/listings/edades/01_bedroom_loft_storage_wardrobe.jpg",
-      alt: "Bedroom with a loft, storage, and a wardrobe at Residencia Edades, Lahug",
+      webp: "/assets/img/listings/edades/08-card.webp",
+      jpg: "/assets/img/listings/edades/08_loft_bed_from_above.jpg",
+      alt: "Loft bed seen from above at Residencia Edades, Lahug",
       width: 800,
       height: 600
     },
